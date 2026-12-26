@@ -1,4 +1,4 @@
-<img src="assets/header.svg" width="100%" alt="Manan Jain, AI and Data Science student at BMSCE Bengaluru. I work on language models, open source, sports tracking and document search.">
+<img src="images/header.svg" width="100%" alt="Manan Jain, AI and Data Science student at BMSCE Bengaluru. I work on language models, open source, sports tracking and document search.">
 
 ### I like knowing how things work, so I build them from zero.
 
@@ -8,10 +8,10 @@ Outside my own projects, I fix bugs in open-source research code and study NFL p
 
 ### My work
 
-<a href="https://github.com/Mananjain2804/mini-llm-from-scratch"><img src="assets/minillm.svg" width="380" alt="mini-llm-from-scratch: my 253M model scores 0.535 on ARC-Easy, against 0.519 for Pythia-410M and 0.491 for GPT-2 medium"></a>
-<a href="https://github.com/ML4SCI/DeepLense-AI-Scientist/pulls?q=is%3Apr+author%3AMananjain2804"><img src="assets/deeplense.svg" width="380" alt="DeepLense at ML4SCI: 5 merged pull requests in an AI tool for dark matter research"></a>
-<a href="https://github.com/Mananjain2804/Secind-Brain"><img src="assets/second-brain.svg" width="380" alt="Second Brain: a private assistant that searches and summarizes your documents on your own computer"></a>
-<img src="assets/nfl.svg" width="380" alt="NFL Big Data Bowl 2027: player tracking from 105,965 NFL plays. Code goes public after the deadline.">
+<a href="https://github.com/Mananjain2804/mini-llm-from-scratch"><img src="images/minillm.svg" width="380" alt="mini-llm-from-scratch: my 253M model scores 0.535 on ARC-Easy, against 0.519 for Pythia-410M and 0.491 for GPT-2 medium"></a>
+<a href="https://github.com/ML4SCI/DeepLense-AI-Scientist/pulls?q=is%3Apr+author%3AMananjain2804"><img src="images/deeplense.svg" width="380" alt="DeepLense at ML4SCI: 5 merged pull requests in an AI tool for dark matter research"></a>
+<a href="https://github.com/Mananjain2804/Secind-Brain"><img src="images/second-brain.svg" width="380" alt="Second Brain: a private assistant that searches and summarizes your documents on your own computer"></a>
+<img src="images/nfl.svg" width="380" alt="NFL Big Data Bowl 2027: player tracking from 105,965 NFL plays. Code goes public after the deadline.">
 
 ### How I work
 
@@ -21,7 +21,7 @@ Outside my own projects, I fix bugs in open-source research code and study NFL p
 
 ### Tools I use
 
-<img src="assets/tools.svg" width="700" alt="Python, PyTorch, scikit-learn, pandas, Polars, FastAPI, ChromaDB, Hugging Face, Git, pytest">
+<img src="images/tools.svg" width="700" alt="Python, PyTorch, scikit-learn, pandas, Polars, FastAPI, ChromaDB, Hugging Face, Git, pytest">
 
 ### Let's talk
 
