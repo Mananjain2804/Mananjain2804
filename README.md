@@ -1,4 +1,4 @@
-<img src="assets/header.svg" width="100%" alt="Manan Jain, AI and Data Science student at BMSCE Bengaluru. The chart shows the real validation loss of his 253M-parameter language model falling from 11.05 to 3.05.">
+<img src="assets/header.svg" width="100%" alt="Manan Jain, AI and Data Science student at BMSCE Bengaluru. I work on language models, open source, sports tracking and document search.">
 
 ### I like knowing how things work, so I build them from zero.
 
